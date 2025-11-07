@@ -1,0 +1,1 @@
+# AI-standard-of-living-predictor
